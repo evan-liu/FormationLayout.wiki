@@ -1,6 +1,6 @@
-
-    layout.view(v1).width(v2.height * 1.5 + 20)
-
+```swift
+layout.view(v1).width(v2.height * 1.5 + 20)
+```
 Created a `NSLayoutConstraint` with
 
 - firstItem: v1
@@ -17,15 +17,19 @@ and
 
 If you want to have other values for relation and priority, here is an example:
 
-    layout.view(v1).widthLessThanOrEqual(v2.height * 1.5 + 20, priority: UILayoutPriorityDefaultHigh)
+```swift
+layout.view(v1).widthLessThanOrEqual(v2.height * 1.5 + 20, priority: UILayoutPriorityDefaultHigh)
+```
 
 If you want to take full control, use `attribute()` methods like:
 
-    layout.view(v1).attribute(.Width, relatedBy: GreaterThanOrEqual, target: v2.height * 1.5 + 20, 
-        priority: UILayoutPriorityDefaultHigh) { constraint in
+```swift
+layout.view(v1).attribute(.Width, relatedBy: GreaterThanOrEqual, target: v2.height * 1.5 + 20, 
+    priority: UILayoutPriorityDefaultHigh) { constraint in
         
-        // Do more with constraint
-    }
+    // Do more with constraint
+}
+```
 
 You can always use a trailing block to capture constraints: 
 
