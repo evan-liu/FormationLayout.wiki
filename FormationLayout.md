@@ -35,7 +35,7 @@ layout.view(icon).center(view).active = true
 Or you can use `activate()` method of `FormationLayout` instead after you setup all constraints.
 
 ```swift
-demo2 { view, v1, v2 in // Show Result of this line
+demo2 { view, v1, v2 in
     var layout = FormationLayout(rootView: view)
     
     layout.view(v1).centerY(view).leading(view)
