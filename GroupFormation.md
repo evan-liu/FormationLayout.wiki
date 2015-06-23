@@ -55,3 +55,23 @@ layout.group(v1, v2, v3)
 layout.activate()
 ```
 ![image](https://cloud.githubusercontent.com/assets/126383/8302256/2f6f20c0-19e9-11e5-88d6-a58c4f957cc2.png)
+
+### sameSize
+
+Use sameWidth(), sameHeight() or sameSize() to make views in the group have the same size.
+
+```swift
+var layout = FormationLayout(rootView: view)
+
+layout.group(v1, v2, v3)
+    .centerY(view)
+    .first { $0.leading(view) }
+    .last { $0.trailing(view) }
+    .height(10)
+    .hSpace(5)
+    .sameWidth()
+
+layout.activate()
+```
+
+![image](https://cloud.githubusercontent.com/assets/126383/8318063/d56055dc-1a55-11e5-9f2c-529b7f6ff6bb.png)
