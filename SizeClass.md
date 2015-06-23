@@ -53,14 +53,15 @@ layout.group(v1, v2, v3, v4, v5)
 
 ### SizeClass
 
-    public enum SizeClass {
-        case Any	// wAny_hAny
-        case WCompact, WRegular // wCompact_hAny & wRegular_hAny
-        case HCompact, HRegular // wAny_hCompact & wAny_hRegular
-        case BothCompact, BothRegular // wCompact_hCompact & wRegular_hRegular
-        case WCompactHRegular, WRegularHCompact // wCompact_hRegular & wRegular_hCompact
-    }
-
+```swift
+public enum SizeClass {
+    case Any	// wAny_hAny
+    case WCompact, WRegular // wCompact_hAny & wRegular_hAny
+    case HCompact, HRegular // wAny_hCompact & wAny_hRegular
+    case BothCompact, BothRegular // wCompact_hCompact & wRegular_hRegular
+    case WCompactHRegular, WRegularHCompact // wCompact_hRegular & wRegular_hCompact
+}
+```
 
 ### Install and Except
 
@@ -68,25 +69,29 @@ By default all constraints will be installed on `.Any`(wAny_hAny). `install()` m
 
 Make sure your install/except methods cover all sizes.
 
-    layout.view(v1).width(100).install(.WCompact)
-    layout.view(v1).width(200).install(.WRegular)
+```swift
+layout.view(v1).width(100).install(.WCompact)
+layout.view(v1).width(200).install(.WRegular)
 
-    layout.group(v1, v2, v3).vSpace(5).install(.BothCompact)
-    layout.group(v1, v2, v3).vSpace(10).except(.BothCompact)
+layout.group(v1, v2, v3).vSpace(5).install(.BothCompact)
+layout.group(v1, v2, v3).vSpace(10).except(.BothCompact)
+```
 
 ### LayoutBlock
 
 Use `layout.block {}` to install constaints to size classes together.
 
-    //-- wAny hAny
-    // ... Create constraints
+```swift
+//-- wAny hAny
+// ... Create constraints
 
-    //-- wCompact_hCompact
-    layout.block {
-    // ... Create constraints
-    }.install(.BothCompact)
+//-- wCompact_hCompact
+layout.block {
+// ... Create constraints
+}.install(.BothCompact)
 
-    //-- not wCompact_hCompact
-    layout.block {
-    // ... Create constraints
-    }.except(.BothCompact)
+//-- not wCompact_hCompact
+layout.block {
+// ... Create constraints
+}.except(.BothCompact)
+```
