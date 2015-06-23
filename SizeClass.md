@@ -50,3 +50,43 @@ layout.group(v1, v2, v3, v4, v5)
 `.HCompact`
 
 ![image](https://cloud.githubusercontent.com/assets/126383/8302394/2a59bab8-19ea-11e5-8b42-24a7c6a5a9b0.png)
+
+### SizeClass
+
+    public enum SizeClass {
+        case Any	// wAny_hAny
+        case WCompact, WRegular // wCompact_hAny & wRegular_hAny
+        case HCompact, HRegular // wAny_hCompact & wAny_hRegular
+        case BothCompact, BothRegular // wCompact_hCompact & wRegular_hRegular
+        case WCompactHRegular, WRegularHCompact // wCompact_hRegular & wRegular_hCompact
+    }
+
+
+### Install and Except
+
+By default all constraints will be installed on `.Any`(wAny_hAny). `install()` method make the constraints only active on some sizes and `except()` methods make the constraints not active on some sizes.
+
+Make sure your install/except methods cover all sizes.
+
+    layout.view(v1).width(100).install(.WCompact)
+    layout.view(v1).width(200).install(.WRegular)
+
+    layout.group(v1, v2, v3).vSpace(5).install(.BothCompact)
+    layout.group(v1, v2, v3).vSpace(10).except(.BothCompact)
+
+### LayoutBlock
+
+Use `layout.block {}` to install constaints to size classes together.
+
+    //-- wAny hAny
+    // ... Create constraints
+
+    //-- wCompact_hCompact
+    layout.block {
+    // ... Create constraints
+    }.install(.BothCompact)
+
+    //-- not wCompact_hCompact
+    layout.block {
+    // ... Create constraints
+    }.except(.BothCompact)
