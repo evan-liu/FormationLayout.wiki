@@ -2,5 +2,6 @@
 - [FormationLayout](./FormationLayout)
 - [LayoutTarget](./LayoutTarget)
 - [FactoryMethods](./FactoryMethods)
+- [Constraints](./Constraints)
 - [GroupFormation](./GroupFormation)
 - [SizeClass](./SizeClass)
