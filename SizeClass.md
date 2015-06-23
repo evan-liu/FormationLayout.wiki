@@ -43,7 +43,7 @@ layout.group(v1, v2, v3, v4, v5)
     }
     .install(.HCompact)
 ```
-`HRegular`
+`.HRegular`
 
 ![image](https://cloud.githubusercontent.com/assets/126383/8302349/ec66d380-19e9-11e5-901b-2729c003c3f9.png)
 
