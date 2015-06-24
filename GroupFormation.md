@@ -75,3 +75,6 @@ layout.activate()
 ```
 
 ![image](https://cloud.githubusercontent.com/assets/126383/8318063/d56055dc-1a55-11e5-9f2c-529b7f6ff6bb.png)
+
+----
+Previous: [Constraints](./Constraints) | Next: [SizeClass](./SizeClass)
