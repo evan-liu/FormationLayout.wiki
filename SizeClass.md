@@ -95,3 +95,6 @@ layout.block {
 // ... Create constraints
 }.except(.BothCompact)
 ```
+
+----
+Previous: [GroupFormation](./GroupFormation)
