@@ -1,4 +1,4 @@
-# Formation Layout
+# FormationLayout
 
 ![banner](https://raw.githubusercontent.com/evan-liu/FormationLayout/master/Doc.playground/Resources/banner.png)
 
