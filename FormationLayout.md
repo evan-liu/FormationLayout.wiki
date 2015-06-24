@@ -41,3 +41,6 @@ layout.view(v2).centerY(view).trailing(view)
 layout.activate()
 ```
 ![image](https://cloud.githubusercontent.com/assets/126383/8301896/575c991c-19e6-11e5-990f-6476a5bfaf3a.png)
+
+----
+Next: [LayoutTarget](./LayoutTarget)
