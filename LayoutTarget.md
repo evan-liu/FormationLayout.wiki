@@ -37,3 +37,6 @@ is the same as
 ```swift
 layout.view(v2).height(v1.height * 2.5)
 ```
+
+----
+Previous: [FormationLayout](./FormationLayout) | Next: [FactoryMethods](./FactoryMethods)
