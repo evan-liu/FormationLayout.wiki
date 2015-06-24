@@ -80,3 +80,6 @@ layout.activate()
 
     layout.view(v2).widthToHeight(by: 1.2, plus: 6)
     //-> v2.width = v2.height * 1.2 + 6
+
+----
+Previous: [LayoutTarget](./LayoutTarget) | Next: [Constraints](./Constraints)
