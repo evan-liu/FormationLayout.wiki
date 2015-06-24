@@ -28,7 +28,7 @@ Use `hSpace()` and `vSpace()` methods to set spaces between views in a group.
         .at(1) { $0.centerX(view) }
 
 ```swift
-var layout = FormationLayout(rootView: view)
+let layout = FormationLayout(rootView: view)
 
 layout.group(v1, v2, v3)
     .size(20)
@@ -43,7 +43,7 @@ layout.activate()
 ### forEach
 
 ```swift
-var layout = FormationLayout(rootView: view)
+let layout = FormationLayout(rootView: view)
 
 layout.group(v1, v2, v3)
     .forEach { v, index, _ in
@@ -61,7 +61,7 @@ layout.activate()
 Use sameWidth(), sameHeight() or sameSize() to make views in the group have the same size.
 
 ```swift
-var layout = FormationLayout(rootView: view)
+let layout = FormationLayout(rootView: view)
 
 layout.group(v1, v2, v3)
     .centerY(view)

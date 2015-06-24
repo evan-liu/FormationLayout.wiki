@@ -4,7 +4,7 @@ Use size classes if you need different layouts on different sizes. Use `Formatio
 
 ```swift
 class ViewController: UIViewController {
-    var layout: FormationLayout!
+    let layout: FormationLayout!
     override func viewDidLoad() {
         super.viewDidLoad()
         layout = FormationLayout(rootView: view)
@@ -18,7 +18,7 @@ class ViewController: UIViewController {
 ```
 
 ```swift
-var layout = FormationLayout(rootView: view)
+let layout = FormationLayout(rootView: view)
 
 layout.view(v3).center(view)
 

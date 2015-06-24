@@ -5,7 +5,7 @@ FormationLayout is the top level layout class for one root view.
 - Added view with no superView will be added to rootView.
 
 ```swift
-var layout = FormationLayout(rootView: view)
+let layout = FormationLayout(rootView: view)
 layout.view(icon).center(view).active = true
 ```
 ![image](https://cloud.githubusercontent.com/assets/126383/8301858/e7a02706-19e5-11e5-8749-70cb6326f8bd.png)
@@ -33,7 +33,7 @@ layout.view(icon).center(view).active = true
 Or you can use `activate()` method of `FormationLayout` instead after you setup all constraints.
 
 ```swift
-var layout = FormationLayout(rootView: view)
+let layout = FormationLayout(rootView: view)
     
 layout.view(v1).centerY(view).leading(view)
 layout.view(v2).centerY(view).trailing(view)
