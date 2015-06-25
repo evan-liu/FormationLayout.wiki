@@ -1,5 +1,3 @@
-## SizeClass
-
 Use size classes if you need different layouts on different sizes. Use `FormationLayout.activate()` method to switch constraints.
 
 ```swift
