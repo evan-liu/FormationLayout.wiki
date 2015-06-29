@@ -23,6 +23,7 @@ demo3 { view, v1, v2, v3 in // Show Result of this line
 }
 ```
 
+![image](https://cloud.githubusercontent.com/assets/126383/8400925/fd1177e0-1e7a-11e5-9bf2-496483c90d8d.png)
 `LayoutGuide`s can also act as a black box, containing a number of other views and controls. This lets you encapsulate part of your view, breaking your layout into modular chunks.
 
 ```swift
@@ -42,3 +43,5 @@ demo3 { view, v1, v2, v3 in // Show Result of this line
     layout.activate()
 }
 ```
+
+![image](https://cloud.githubusercontent.com/assets/126383/8400932/1197d114-1e7b-11e5-81df-c03a16444002.png)
