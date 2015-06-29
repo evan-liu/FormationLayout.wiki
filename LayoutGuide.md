@@ -33,13 +33,15 @@ demo3 { view, v1, v2, v3 in // Show Result of this line
     
     let panel1 = LayoutGuide()
     let panel2 = LayoutGuide()
+    let panel3 = LayoutGuide()
     
     layout.view(panel1).size(view / 2).top(view).leading(view)
-    layout.view(panel2).size(view / 2).bottom(view).trailing(view)
+    layout.view(panel2).size(view / 2).top(view).trailing(view)
+    layout.view(panel3).width(view).height(view / 2).bottom(view).leading(view)
     
-    layout.view(v1).center(view)
-    layout.view(v2).center(panel1)
-    layout.view(v3).center(panel2)
+    layout.view(v1).center(panel1)
+    layout.view(v2).center(panel2) 
+    layout.view(v3).center(panel3)
     
     layout.activate()
 }
