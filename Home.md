@@ -18,3 +18,4 @@ Clone the project then open Doc.xcworkspace (**not** Doc.playground). Play with 
 - [Constraints](./Constraints)
 - [GroupFormation](./GroupFormation)
 - [SizeClass](./SizeClass)
+- [LayoutGuide](./LayoutGuide)
