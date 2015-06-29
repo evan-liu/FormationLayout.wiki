@@ -95,4 +95,4 @@ layout.block {
 ```
 
 ----
-Previous: [GroupFormation](./GroupFormation)
+Previous: [GroupFormation](./GroupFormation) | Next: [LayoutGuide](./LayoutGuide)
