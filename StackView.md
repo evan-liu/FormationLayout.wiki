@@ -28,9 +28,6 @@ var hCompactConfig = hRegularConfig
 hCompactConfig.axis = .Horizontal
 hCompactConfig.spacing = 20
 layout.stack(stack, config: hCompactConfig, arrangedSubviews: [v1, v2]).install(.HCompact)
-
-// Try (.Regular, .Compact)!
-layout.activate(.Regular, .Regular)
 ```
 
 `.HRegular`
