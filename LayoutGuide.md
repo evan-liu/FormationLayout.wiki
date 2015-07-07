@@ -46,4 +46,4 @@ layout.activate()
 ![image](https://cloud.githubusercontent.com/assets/126383/8400932/1197d114-1e7b-11e5-81df-c03a16444002.png)
 
 ----
-Previous: [SizeClass](./SizeClass)
+Previous: [SizeClass](./SizeClass) | Next: [StackView](./StackView)
