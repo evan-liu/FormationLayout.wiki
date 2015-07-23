@@ -38,4 +38,5 @@ layout.stack(stack, config: hCompactConfig, arrangedSubviews: [v1, v2]).install(
 
 ![image](https://cloud.githubusercontent.com/assets/126383/8538123/ff89848a-24bb-11e5-8c72-ce84030c3300.png)
 
+----
 Previous: [LayoutGuide](./LayoutGuide)
