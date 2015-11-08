@@ -1,12 +1,12 @@
-FormationLayout is the top level layout class for one root view.
+`FormationLayout` is the top level layout class for one root view.
 
-- FormationLayout takes a UIView as its rootView.
-- translatesAutoresizingMaskIntoConstraints of rootView and all added views will be set to false.
-- Added view with no superView will be added to rootView.
+- `FormationLayout` takes a `UIView` as its `rootView`.
+- translatesAutoresizingMaskIntoConstraints of `rootView` and all added views will be set to false.
+- Added view with no `superView` will be added to `rootView`.
 
 ```swift
-let layout = FormationLayout(rootView: view)
-layout.view(icon).center(view).active = true
+FormationLayout(rootView: canvas)
+    .view(icon).center(canvas)
 ```
 ![image](https://cloud.githubusercontent.com/assets/126383/8301858/e7a02706-19e5-11e5-8749-70cb6326f8bd.png)
 
@@ -20,26 +20,13 @@ Create `ViewFormation` use `FormationLayout.view()` method.
 layout.view(icon)
 ```
 
-### Activate constraints
-
-Constraints are not active when they are created. 
-
-If you have only one or two views you can set the `active` property to true. 
-
 ```swift
-layout.view(icon).center(view).active = true
+let layout = FormationLayout(rootView: canvas)
+    
+layout.view(icon1).centerY(canvas).leading(canvas)
+layout.view(icon2).centerY(canvas).trailing(canvas)
 ```
 
-Or you can use `activate()` method of `FormationLayout` instead after you setup all constraints.
-
-```swift
-let layout = FormationLayout(rootView: view)
-    
-layout.view(v1).centerY(view).leading(view)
-layout.view(v2).centerY(view).trailing(view)
-    
-layout.activate()
-```
 ![image](https://cloud.githubusercontent.com/assets/126383/8301896/575c991c-19e6-11e5-990f-6476a5bfaf3a.png)
 
 ----

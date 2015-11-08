@@ -5,7 +5,7 @@ class ViewController: UIViewController {
     let layout: FormationLayout!
     override func viewDidLoad() {
         super.viewDidLoad()
-        layout = FormationLayout(rootView: view)
+        layout = FormationLayout(rootView: view, activateAddedFormations: false)
         // ... Create constraints
         layout.activate(traitCollection)
     }
@@ -16,11 +16,11 @@ class ViewController: UIViewController {
 ```
 
 ```swift
-let layout = FormationLayout(rootView: view)
+let layout = FormationLayout(rootView: canvas, activateAddedFormations: false)
 
-layout.view(v3).center(view)
+layout.view(icon3).center(canvas)
 
-layout.group(v1, v2, v3, v4, v5)
+layout.group(icon1, icon2, icon3, icon4, icon5)
     .vSpace(10)
     .forEach { icon, index, group in
         icon.size(CGFloat(25 + 5 * index))
@@ -30,13 +30,13 @@ layout.group(v1, v2, v3, v4, v5)
     }
     .install(.HRegular)
 
-layout.group(v1, v2, v3, v4, v5)
+layout.group(icon1, icon2, icon3, icon4, icon5)
     .hSpace(10)
     .forEach { icon, index, group in
         let distance = CGFloat(abs(2 - index))
         icon.size(50 - 10 * distance)
         if index != 2 {
-            icon.top(v3 - 5 * distance)
+            icon.top(icon3 - 5 * distance)
         }
     }
     .install(.HCompact)
@@ -68,11 +68,11 @@ By default all constraints will be installed on `.Any`(wAny_hAny). `install()` m
 Make sure your install/except methods cover all sizes.
 
 ```swift
-layout.view(v1).width(100).install(.WCompact)
-layout.view(v1).width(200).install(.WRegular)
+layout.view(icon1).width(100).install(.WCompact)
+layout.view(icon1).width(200).install(.WRegular)
 
-layout.group(v1, v2, v3).vSpace(5).install(.BothCompact)
-layout.group(v1, v2, v3).vSpace(10).except(.BothCompact)
+layout.group(icon1, icon2, icon3).vSpace(5).install(.BothCompact)
+layout.group(icon1, icon2, icon3).vSpace(10).except(.BothCompact)
 ```
 
 ### LayoutBlock
