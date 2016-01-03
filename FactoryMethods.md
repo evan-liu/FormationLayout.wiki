@@ -78,5 +78,17 @@ layout.view(icon3).centerX(canvas).bottom(canvas).height(20).widthToHeight(by: 1
     layout.view(icon2).widthToHeight(by: 1.2, plus: 6)
     //-> icon2.width = icon2.height * 1.2 + 6
 
+### To Container (superview)
+
+```swift
+canvas.layout {
+    $0.view(icon1).pinLeading(padding: 10).pinTop(padding: 10)
+    $0.view(icon2).fillWidth(padding: 10).pinCenterY(offset: 5)
+    $0.view(icon3).pinTrailing().pinBottom()
+}
+```
+
+![image](https://cloud.githubusercontent.com/assets/126383/12076820/7fd5a220-b221-11e5-8cc5-3c22e6badb8a.png)
+
 ----
 Previous: [LayoutTarget](./LayoutTarget) | Next: [Constraints](./Constraints)
