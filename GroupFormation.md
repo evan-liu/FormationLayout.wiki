@@ -4,7 +4,7 @@ All methods of `ViewFormation` are also avaliable in `GroupFormation`. The group
 
 will create 6 constraints:
 
-- `.centerX(icon1)`
+- `.width(icon1)`
     - icon2.width = icon1.width
     - icon3.width = icon1.width
 - `.center(icon2)`
